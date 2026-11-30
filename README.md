@@ -1,4 +1,4 @@
-# Color Picker
+# Color Picker for Chromium based browsers
 
 The simplest color picker you'll ever see that gets the job done. Made for personal use.
 
