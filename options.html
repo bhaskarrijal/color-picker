@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Color Picker Settings</title>
+    <link rel="stylesheet" href="options.css">
+    <script src="options.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <fieldset disabled>
+        <legend>Clipboard format</legend>
+        <div class="formats">
+          <label><input type="radio" name="color-format" value="hex" checked><span>HEX</span></label>
+          <label><input type="radio" name="color-format" value="rgb"><span>RGB</span></label>
+          <label><input type="radio" name="color-format" value="hsl"><span>HSL</span></label>
+        </div>
+      </fieldset>
+      <p id="status" role="status"></p>
+    </main>
+  </body>
+</html>

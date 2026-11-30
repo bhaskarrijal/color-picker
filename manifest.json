@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "name": "Color Picker",
   "version": "1.0.0",
-  "description": "Click the toolbar icon, pick a color, and copy its hex code.",
-  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "description": "Click the toolbar icon, pick a color, and copy its code.",
+  "permissions": ["activeTab", "scripting", "clipboardWrite", "storage", "contextMenus"],
   "background": {
     "service_worker": "background.js"
   },
